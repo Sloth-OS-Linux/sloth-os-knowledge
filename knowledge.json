@@ -17,6 +17,15 @@
     "reports": 4
    }
   },
+  "umu-1003590": {
+   "amd": {
+    "fixes": [],
+    "last": "2026-09",
+    "line": "GE-Proton",
+    "profile": "default",
+    "reports": 7
+   }
+  },
   "umu-1017180": {
    "amd": {
     "fixes": [],
@@ -182,6 +191,13 @@
    }
   },
   "umu-1147550": {
+   "amd": {
+    "fixes": [],
+    "last": "2026-07",
+    "line": "GE-Proton",
+    "profile": "default",
+    "reports": 4
+   },
    "any": {
     "fixes": [],
     "last": "2026-10",
@@ -791,6 +807,13 @@
    }
   },
   "umu-1641960": {
+   "any": {
+    "fixes": [],
+    "last": "2025-06",
+    "line": "GE-Proton",
+    "profile": "default",
+    "reports": 8
+   },
    "nvidia": {
     "fixes": [],
     "last": "2025-06",
@@ -1034,6 +1057,13 @@
     "line": "GE-Proton",
     "profile": "default",
     "reports": 7
+   },
+   "nvidia": {
+    "fixes": [],
+    "last": "2026-03",
+    "line": "GE-Proton",
+    "profile": "default",
+    "reports": 5
    }
   },
   "umu-1939970": {
@@ -1239,6 +1269,24 @@
     "reports": 3
    }
   },
+  "umu-21130": {
+   "nvidia": {
+    "fixes": [],
+    "last": "2026-01",
+    "line": "GE-Proton",
+    "profile": "default",
+    "reports": 3
+   }
+  },
+  "umu-2124490": {
+   "nvidia": {
+    "fixes": [],
+    "last": "2026-03",
+    "line": "GE-Proton",
+    "profile": "default",
+    "reports": 17
+   }
+  },
   "umu-2130460": {
    "amd": {
     "fixes": [],
@@ -1368,6 +1416,13 @@
    }
   },
   "umu-2229940": {
+   "any": {
+    "fixes": [],
+    "last": "2026-06",
+    "line": "GE-Proton",
+    "profile": "default",
+    "reports": 7
+   },
    "nvidia": {
     "fixes": [],
     "last": "2026-06",
@@ -1502,14 +1557,14 @@
     "last": "2026-11",
     "line": "GE-Proton",
     "profile": "default",
-    "reports": 53
+    "reports": 52
    },
    "any": {
     "fixes": [],
     "last": "2026-11",
     "line": "GE-Proton",
     "profile": "default",
-    "reports": 108
+    "reports": 107
    },
    "intel": {
     "fixes": [],
@@ -1539,14 +1594,7 @@
     "last": "2026-10",
     "line": "GE-Proton",
     "profile": "default",
-    "reports": 49
-   },
-   "intel": {
-    "fixes": [],
-    "last": "2025-05",
-    "line": "GE-Proton",
-    "profile": "default",
-    "reports": 3
+    "reports": 48
    }
   },
   "umu-2456740": {
@@ -2582,22 +2630,6 @@
     "reports": 3
    }
   },
-  "umu-346010": {
-   "amd": {
-    "fixes": [],
-    "last": "2026-08",
-    "line": "GE-Proton",
-    "profile": "default",
-    "reports": 4
-   },
-   "any": {
-    "fixes": [],
-    "last": "2026-09",
-    "line": "GE-Proton",
-    "profile": "default",
-    "reports": 6
-   }
-  },
   "umu-346110": {
    "amd": {
     "fixes": [],
@@ -3488,6 +3520,13 @@
     "line": "GE-Proton",
     "profile": "default",
     "reports": 3
+   },
+   "any": {
+    "fixes": [],
+    "last": "2025-12",
+    "line": "GE-Proton",
+    "profile": "default",
+    "reports": 3
    }
   },
   "umu-674020": {
@@ -3497,6 +3536,13 @@
     "line": "GE-Proton",
     "profile": "default",
     "reports": 4
+   },
+   "any": {
+    "fixes": [],
+    "last": "2025-01",
+    "line": "GE-Proton",
+    "profile": "default",
+    "reports": 6
    }
   },
   "umu-678950": {
@@ -3541,19 +3587,12 @@
    }
   },
   "umu-70400": {
-   "any": {
-    "fixes": [],
-    "last": "2026-06",
-    "line": "GE-Proton",
-    "profile": "default",
-    "reports": 7
-   },
    "nvidia": {
     "fixes": [],
     "last": "2026-06",
     "line": "GE-Proton",
     "profile": "default",
-    "reports": 5
+    "reports": 4
    }
   },
   "umu-738060": {
